@@ -27,13 +27,10 @@ Building with AI agents and the Minecraft server ecosystem
 
 ## 🚀 Vibe Coding
 
-- [Pi Coding Agent][Pi Coding Agent]
-- [Claude Code][Claude Code]
-- [CC Switch][CC Switch]
-- [Hermes][Hermes]
-- [OpenClaw][OpenClaw]
-- [Codex][Codex]
-- [TRAE][TRAE]
+- [Hermes][Hermes] · [OpenClaw][OpenClaw]
+- [Pi Coding Agent][Pi Coding Agent] · [Claude Code][Claude Code] · [Codex][Codex]
+- [Herdr][Herdr] · [Orca][Orca]
+
 
 ## 🔗 相关组织
 
@@ -67,9 +64,9 @@ Building with AI agents and the Minecraft server ecosystem
 [joker@spi]: <https://swiftpackageindex.com/wangzhizhou>
 
 [Pi Coding Agent]: <https://pi.dev>
-[TRAE]: <https://www.trae.cn/>
-[CC Switch]: <https://ccswitch.io/zh/>
 [Claude Code]: <https://claude.com/product/claude-code>
 [Codex]: <https://chatgpt.com/codex>
 [Hermes]: <https://hermes-agent.nousresearch.com/>
 [OpenClaw]: <https://openclaw.ai/>
+[Herdr]: <https://herdr.dev/>
+[Orca]: <https://orca.dev/>
